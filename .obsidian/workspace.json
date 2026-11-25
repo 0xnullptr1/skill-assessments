@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AEN/AEN.md",
+                "file": "Footprinting/2-Medium/Footprinting Lab - Medium.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AEN"
+              "title": "Footprinting Lab - Medium"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "sam",
+                "query": "xfree",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,7 +79,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -198,9 +199,9 @@
   },
   "active": "55ab55394af1c64d",
   "lastOpenFiles": [
+    "AEN/AEN.md",
     "AEN/vhosts/monitoring/monitoring2.png",
     "AEN/vhosts/monitoring/monitoring3.png",
-    "AEN/AEN.md",
     "AEN/ms01/9.png",
     "AEN/ms01/8.png",
     "AEN/ms01/7.png",
@@ -209,7 +210,6 @@
     "AEN/ms01/4.png",
     "AEN/ms01/3.png",
     "AEN/ms01/2.png",
-    "AEN/ms01/1.png",
     "AEN/ms01",
     "AEN/dev01",
     "AEN/bh",
