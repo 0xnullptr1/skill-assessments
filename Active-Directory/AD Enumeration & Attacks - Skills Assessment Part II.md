@@ -229,3 +229,159 @@ Started: Mon Nov 30 08:16:41 2026
 Stopped: Mon Nov 30 08:16:47 2026
 
 ```
+
+host discovery:
+
+```
+fping -asgq 172.16.7.0/24
+172.16.7.3
+172.16.7.50
+172.16.7.60
+172.16.7.240
+
+     254 targets
+       4 alive
+     250 unreachable
+       0 unknown addresses
+
+    1000 timeouts (waiting for response)
+    1004 ICMP Echos sent
+       4 ICMP Echo Replies received
+    1000 other ICMP received
+
+ 0.093 ms (min round trip time)
+ 0.999 ms (avg round trip time)
+ 1.67 ms (max round trip time)
+        9.158 sec (elapsed real time)
+
+```
+
+```
+┌─[✗]─[htb-student@skills-par01]─[~]
+└──╼ $nmap -sC -sV 172.16.7.3                                                                                                                                                                                                               
+Starting Nmap 7.92 ( https://nmap.org ) at 2026-11-30 08:19 EST
+Nmap scan report for inlanefreight.local (172.16.7.3)
+Host is up (0.071s latency).
+Not shown: 989 closed tcp ports (conn-refused)
+PORT     STATE SERVICE       VERSION
+53/tcp   open  domain        Simple DNS Plus
+88/tcp   open  kerberos-sec  Microsoft Windows Kerberos (server time: 2026-11-30 13:19:09Z)
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+389/tcp  open  ldap          Microsoft Windows Active Directory LDAP (Domain: INLANEFREIGHT.LOCAL0., Site: Default-First-Site-Name)
+445/tcp  open  microsoft-ds?
+464/tcp  open  kpasswd5?
+593/tcp  open  ncacn_http    Microsoft Windows RPC over HTTP 1.0
+636/tcp  open  tcpwrapped
+3268/tcp open  ldap          Microsoft Windows Active Directory LDAP (Domain: INLANEFREIGHT.LOCAL0., Site: Default-First-Site-Name)
+3269/tcp open  tcpwrapped
+Service Info: Host: DC01; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+|_nbstat: NetBIOS name: DC01, NetBIOS user: <unknown>, NetBIOS MAC: 00:50:56:8a:dd:41 (VMware)
+|_clock-skew: -3s
+| smb2-time: 
+|   date: 2026-11-30T13:19:10
+|_  start_date: N/A
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 16.27 seconds
+```
+
+```
+┌─[htb-student@skills-par01]─[~]
+└──╼ $nmap -sC -sV 172.16.7.50
+Starting Nmap 7.92 ( https://nmap.org ) at 2026-11-30 08:19 EST
+Nmap scan report for 172.16.7.50
+Host is up (0.050s latency).
+Not shown: 996 closed tcp ports (conn-refused)
+PORT     STATE SERVICE       VERSION
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp  open  microsoft-ds?
+3389/tcp open  ms-wbt-server Microsoft Terminal Services
+|_ssl-date: 2026-11-30T13:20:12+00:00; -2s from scanner time.
+| ssl-cert: Subject: commonName=MS01.INLANEFREIGHT.LOCAL
+| Not valid before: 2026-11-29T13:08:07
+|_Not valid after:  2027-05-31T13:08:07
+| rdp-ntlm-info: 
+|   Target_Name: INLANEFREIGHT
+|   NetBIOS_Domain_Name: INLANEFREIGHT
+|   NetBIOS_Computer_Name: MS01
+|   DNS_Domain_Name: INLANEFREIGHT.LOCAL
+|   DNS_Computer_Name: MS01.INLANEFREIGHT.LOCAL
+|   DNS_Tree_Name: INLANEFREIGHT.LOCAL
+|   Product_Version: 10.0.17763
+|_  System_Time: 2026-11-30T13:20:07+00:00
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+|_clock-skew: mean: -2s, deviation: 0s, median: -2s
+| smb2-time: 
+|   date: 2026-11-30T13:20:07
+|_  start_date: N/A
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+|_nbstat: NetBIOS name: MS01, NetBIOS user: <unknown>, NetBIOS MAC: 00:50:56:8a:71:dd (VMware)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 27.25 seconds
+```
+
+```
+┌─[htb-student@skills-par01]─[~]
+└──╼ $nmap -sC -sV 172.16.7.60
+Starting Nmap 7.92 ( https://nmap.org ) at 2026-11-30 08:20 EST
+Nmap scan report for 172.16.7.60
+Host is up (0.072s latency).
+Not shown: 996 closed tcp ports (conn-refused)
+PORT     STATE SERVICE       VERSION
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp  open  microsoft-ds?
+1433/tcp open  ms-sql-s      Microsoft SQL Server 2019 15.00.2000.00; RTM
+| ssl-cert: Subject: commonName=SSL_Self_Signed_Fallback
+| Not valid before: 2026-11-30T13:08:15
+|_Not valid after:  2056-11-30T13:08:15
+|_ssl-date: 2026-11-30T13:20:43+00:00; -2s from scanner time.
+| ms-sql-ntlm-info: 
+|   Target_Name: INLANEFREIGHT
+|   NetBIOS_Domain_Name: INLANEFREIGHT
+|   NetBIOS_Computer_Name: SQL01
+|   DNS_Domain_Name: INLANEFREIGHT.LOCAL
+|   DNS_Computer_Name: SQL01.INLANEFREIGHT.LOCAL
+|   DNS_Tree_Name: INLANEFREIGHT.LOCAL
+|_  Product_Version: 10.0.17763
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+|_clock-skew: mean: -2s, deviation: 0s, median: -2s
+| smb2-time: 
+|   date: 2026-11-30T13:20:38
+|_  start_date: N/A
+| ms-sql-info: 
+|   Windows server name: SQL01
+|   172.16.7.60\SQLEXPRESS: 
+|     Instance name: SQLEXPRESS
+|     Version: 
+|       name: Microsoft SQL Server 2019 RTM
+|       number: 15.00.2000.00
+|       Product: Microsoft SQL Server 2019
+|       Service pack level: RTM
+|       Post-SP patches applied: false
+|     TCP port: 1433
+|_    Clustered: false
+|_nbstat: NetBIOS name: SQL01, NetBIOS user: <unknown>, NetBIOS MAC: 00:50:56:8a:f1:9a (VMware)
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 26.15 seconds
+┌─[htb-student@skills-par01]─[~]
+└──╼ $                                                         
+```
