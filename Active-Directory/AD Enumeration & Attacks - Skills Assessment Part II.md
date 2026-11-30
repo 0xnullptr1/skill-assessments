@@ -385,3 +385,19 @@ Nmap done: 1 IP address (1 host up) scanned in 26.15 seconds
 ┌─[htb-student@skills-par01]─[~]
 └──╼ $                                                         
 ```
+
+Users enumeration
+
+```
+$crackmapexec smb 172.16.7.3 -u ab920 -p weasal --users | tee -a usernames.txt                                                                                                                                                         
+SMB         172.16.7.3      445    DC01             [*] Windows 10.0 Build 17763 x64 (name:DC01) (domain:INLANEFREIGHT.LOCAL) (signing:True) (SMBv1:False)
+SMB         172.16.7.3      445    DC01             [+] INLANEFREIGHT.LOCAL\ab920:weasal 
+SMB         172.16.7.3      445    DC01             [+] Enumerated domain user(s)
+SMB         172.16.7.3      445    DC01             INLANEFREIGHT.LOCAL\Administrator                  badpwdcount: 0 baddpwdtime: 2022-04-21 17:29:52.072801
+SMB         172.16.7.3      445    DC01             INLANEFREIGHT.LOCAL\Guest                          badpwdcount: 0 baddpwdtime: 1600-12-31 19:03:58
+
+```
+
+```
+grep -oP 'INLANEFREIGHT\.LOCAL\\\K\S+' usernames.txt > usernames2.txt
+```
