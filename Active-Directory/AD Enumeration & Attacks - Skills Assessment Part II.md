@@ -498,3 +498,28 @@ smbmap -u br086 -p Welcome1 -H 172.16.7.3 -R "Department Shares"
 ┌─[htb-student@skills-par01]─[~]
 └──╼ $                           
 ```
+
+```
+smbclient -U 'INLANEFREIGHT.LOCAL\br086' '//172.16.7.3/Department Shares' --password='Welcome1'                                                                                                                                       
+Enter INLANEFREIGHT.LOCAL\br086's password: 
+Try "help" to get a list of possible commands.
+smb: \> ls
+  .                                   D        0  Fri Apr  1 11:04:01 2022
+  ..                                  D        0  Fri Apr  1 11:04:01 2022
+  Accounting                          D        0  Fri Apr  1 11:04:03 2022
+  Executives                          D        0  Fri Apr  1 11:03:58 2022
+  Finance                             D        0  Fri Apr  1 11:03:54 2022
+  HR                                  D        0  Fri Apr  1 11:03:43 2022
+  IT                                  D        0  Fri Apr  1 11:03:39 2022
+  Marketing                           D        0  Fri Apr  1 11:03:50 2022
+  R&D                                 D        0  Fri Apr  1 11:03:46 2022
+
+                10328063 blocks of size 4096. 8142776 blocks available
+smb: \> cd it
+smb: \it\> cd private
+smb: \it\private\> cd development
+smb: \it\private\development\> get web.config
+getting file \it\private\development\web.config of size 1203 as web.config (167.8 KiloBytes/sec) (average 167.8 KiloBytes/sec)
+smb: \it\private\development\> 
+
+```
