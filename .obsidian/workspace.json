@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Footprinting/2-Medium/Footprinting Lab - Medium.md",
+                "file": "Active-Directory/AD Enumeration & Attacks - Skills Assessment Part II.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Footprinting Lab - Medium"
+              "title": "AD Enumeration & Attacks - Skills Assessment Part II"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "xfree",
+                "query": "sam",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -200,6 +199,8 @@
   "active": "55ab55394af1c64d",
   "lastOpenFiles": [
     "AEN/AEN.md",
+    "Active-Directory/AD Enumeration & Attacks - Skills Assessment Part II.md",
+    "Active-Directory",
     "AEN/vhosts/monitoring/monitoring2.png",
     "AEN/vhosts/monitoring/monitoring3.png",
     "AEN/ms01/9.png",
@@ -219,7 +220,6 @@
     "AEN/vhosts/monitoring",
     "AEN/vhosts/tracking",
     "AEN/vhosts/support",
-    "AEN/vhosts/status",
     "AEN/vhosts/Untitled.md",
     "Footprinting/3-Hard/Footprinting Lab - Hard.md",
     "Footprinting/Medium/Footprinting Lab - Medium.md",
