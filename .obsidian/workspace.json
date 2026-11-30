@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "net rpc",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -197,14 +196,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "08e2a9f2faeb393b",
+  "active": "55ab55394af1c64d",
   "lastOpenFiles": [
+    "Footprinting/2-Medium/Footprinting Lab - Medium.md",
     "Active-Directory/screen/2.png",
     "Active-Directory/screen/1.png",
     "Active-Directory/screen",
-    "AEN/AEN.md",
     "Active-Directory/AD Enumeration & Attacks - Skills Assessment Part II.md",
     "Active-Directory",
+    "AEN/AEN.md",
     "AEN/vhosts/monitoring/monitoring2.png",
     "AEN/vhosts/monitoring/monitoring3.png",
     "AEN/ms01/9.png",
@@ -213,7 +213,6 @@
     "AEN/ms01/6.png",
     "AEN/ms01/5.png",
     "AEN/ms01/4.png",
-    "AEN/ms01/3.png",
     "AEN/ms01",
     "AEN/dev01",
     "AEN/bh",
