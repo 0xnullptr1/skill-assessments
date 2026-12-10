@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Active-Directory/AD Enumeration & Attacks - Skills Assessment Part II.md",
+                "file": "AEN/AEN.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AD Enumeration & Attacks - Skills Assessment Part II"
+              "title": "AEN"
             }
           }
         ]
@@ -196,10 +196,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b07b77640a52a3c0",
+  "active": "55ab55394af1c64d",
   "lastOpenFiles": [
-    "Active-Directory/screens/2.png",
     "Active-Directory/AD Enumeration & Attacks - Skills Assessment Part II.md",
+    "Active-Directory/screens/2.png",
     "Footprinting/2-Medium/Footprinting Lab - Medium.md",
     "Active-Directory/screens/1.png",
     "Active-Directory/screens",
