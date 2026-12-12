@@ -11,14 +11,12 @@
             "id": "55ab55394af1c64d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "AEN/AEN.md",
-                "mode": "source",
-                "source": false
+                "file": "AEN/vhosts/monitoring/monitoring7.png"
               },
-              "icon": "lucide-file",
-              "title": "AEN"
+              "icon": "lucide-image",
+              "title": "monitoring7"
             }
           }
         ]
@@ -198,21 +196,22 @@
   },
   "active": "55ab55394af1c64d",
   "lastOpenFiles": [
+    "AEN/vhosts/monitoring/monitoring8.png",
+    "AEN/vhosts/monitoring/monitoring7.png",
+    "AEN/vhosts/monitoring/monitoring6.png",
+    "AEN/AEN.md",
     "Active-Directory/AD Enumeration & Attacks - Skills Assessment Part II.md",
     "Active-Directory/screens/2.png",
     "Footprinting/2-Medium/Footprinting Lab - Medium.md",
     "Active-Directory/screens/1.png",
     "Active-Directory/screens",
     "Active-Directory",
-    "AEN/AEN.md",
     "AEN/vhosts/monitoring/monitoring2.png",
     "AEN/vhosts/monitoring/monitoring3.png",
     "AEN/ms01/9.png",
     "AEN/ms01/8.png",
     "AEN/ms01/7.png",
     "AEN/ms01/6.png",
-    "AEN/ms01/5.png",
-    "AEN/ms01/4.png",
     "AEN/ms01",
     "AEN/dev01",
     "AEN/bh",
