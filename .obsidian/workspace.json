@@ -11,12 +11,14 @@
             "id": "55ab55394af1c64d",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "AEN/vhosts/monitoring/monitoring7.png"
+                "file": "AEN/AEN.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "monitoring7"
+              "icon": "lucide-file",
+              "title": "AEN"
             }
           }
         ]
@@ -196,8 +198,8 @@
   },
   "active": "55ab55394af1c64d",
   "lastOpenFiles": [
-    "AEN/vhosts/monitoring/monitoring8.png",
     "AEN/vhosts/monitoring/monitoring7.png",
+    "AEN/vhosts/monitoring/monitoring8.png",
     "AEN/vhosts/monitoring/monitoring6.png",
     "AEN/AEN.md",
     "Active-Directory/AD Enumeration & Attacks - Skills Assessment Part II.md",
