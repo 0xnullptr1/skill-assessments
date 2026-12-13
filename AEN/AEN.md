@@ -1235,7 +1235,7 @@ dir c:\users
 12/14/2020  06:30 PM    <DIR>          Public
 ```
 
-> [!note] `hporter` does not appear in the `lsadump::sam` output above, which only lists `Administrator` and `mpalledorous`; it is likely a domain account whose profile was cached locally rather than a local SAM entry.
+> `hporter` does not appear in the `lsadump::sam` output above, which only lists `Administrator` and `mpalledorous`; it is likely a domain account whose profile was cached locally rather than a local SAM entry.
 
 ---
 
