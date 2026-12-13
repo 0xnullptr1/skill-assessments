@@ -451,7 +451,7 @@ HTB{0eb0ab788df18c3115ac43b1c06ae6c4} # same of the ftp server
 ```
 
 
-> [!note] This shell is kept for later local privilege escalation and pivoting into the internal networks.
+> This shell is kept for later local privilege escalation and pivoting into the internal networks.
 
 ---
 
