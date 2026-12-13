@@ -854,7 +854,7 @@ ens192: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         ether 00:50:56:8a:e5:8f  txqueuelen 1000  (Ethernet)
 ```
 
-> [!note] `ifconfig` also listed a dozen `veth*` interfaces belonging to Docker containers on the host; these carry no routable traffic and are omitted here.
+> `ifconfig` also listed a dozen `veth*` interfaces belonging to Docker containers on the host; these carry no routable traffic and are omitted here.
 
 A sweep of the scoped subnet confirms three live hosts:
 
