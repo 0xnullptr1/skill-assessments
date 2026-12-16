@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AEN/AEN.md",
+                "file": "Active-Directory/AD Enumeration & Attacks - Skills Assessment Part II.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AEN"
+              "title": "AD Enumeration & Attacks - Skills Assessment Part II"
             }
           }
         ]
@@ -198,10 +198,10 @@
   },
   "active": "55ab55394af1c64d",
   "lastOpenFiles": [
+    "AEN/AEN.md",
     "AEN/vhosts/monitoring/monitoring7.png",
     "AEN/vhosts/monitoring/monitoring8.png",
     "AEN/vhosts/monitoring/monitoring6.png",
-    "AEN/AEN.md",
     "Active-Directory/AD Enumeration & Attacks - Skills Assessment Part II.md",
     "Active-Directory/screens/2.png",
     "Footprinting/2-Medium/Footprinting Lab - Medium.md",
@@ -213,7 +213,6 @@
     "AEN/ms01/9.png",
     "AEN/ms01/8.png",
     "AEN/ms01/7.png",
-    "AEN/ms01/6.png",
     "AEN/ms01",
     "AEN/dev01",
     "AEN/bh",
